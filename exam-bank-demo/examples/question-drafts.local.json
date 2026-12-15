@@ -1,0 +1,97 @@
+{
+  "format": "pediatric-rag-quiz-draft-v1",
+  "mode": "local_template",
+  "model": null,
+  "embedding": "Local term vectors",
+  "instruction": "Generate 2 short answers and 1 scenario case study.",
+  "requested_count": 3,
+  "requested_question_counts": {
+    "short_answer": 2,
+    "scenario_case_study": 1
+  },
+  "scope_sections": [
+    "Active listening",
+    "Shared understanding",
+    "Reflective summary",
+    "Descriptive feedback",
+    "Practice log",
+    "Learning objective"
+  ],
+  "source": {
+    "file": "synthetic-study-notes.pdf",
+    "sha256": "ea3e67b090027c1ef7f4794017070ebeecbcfa5e5b687de09cca5af71d0aaeb4",
+    "pages": 6
+  },
+  "items": [
+    {
+      "type": "scenario_case_study",
+      "status": "draft",
+      "topic": "Active listening",
+      "stem": "Which concept does the learner's action illustrate, and what detail supports your answer?",
+      "answer": "The applicable concept is Active listening. The learner is focusing on what another person says and checking that their meaning has been understood.",
+      "explanation": "Active listening is the process of focusing on what another person says and checking that their meaning has been understood.",
+      "evidence_quote": "Active listening is the process of focusing on what another person says and checking that their meaning has been understood.",
+      "scenario": "In a practice exercise, a learner is focusing on what another person says and checking that their meaning has been understood.",
+      "scoring_criteria": "1 point for identifying Active listening. 1 point for identifying the relevant detail. The learner is focusing on what another person says and checking that their meaning has been understood.",
+      "source_info": {
+        "file": "synthetic-study-notes.pdf",
+        "page": 1,
+        "section": "Active listening",
+        "chunk_id": "p001-01",
+        "page_label": null,
+        "sha256": "ea3e67b090027c1ef7f4794017070ebeecbcfa5e5b687de09cca5af71d0aaeb4"
+      },
+      "retrieved_chunk_ids": [
+        "p001-01",
+        "p002-01"
+      ],
+      "search_query": "Active listening is the process of focusing on what another person says and checking that their meaning has been understood."
+    },
+    {
+      "type": "short_answer",
+      "status": "draft",
+      "topic": "Shared understanding",
+      "stem": "When does Shared understanding occur?",
+      "answer": "Shared understanding occurs when discussion participants agree about the meaning of what was said.",
+      "explanation": "The reference answer quotes the sentence that the question asks about.",
+      "evidence_quote": "Shared understanding occurs when discussion participants agree about the meaning of what was said.",
+      "source_info": {
+        "file": "synthetic-study-notes.pdf",
+        "page": 2,
+        "section": "Shared understanding",
+        "chunk_id": "p002-01",
+        "page_label": null,
+        "sha256": "ea3e67b090027c1ef7f4794017070ebeecbcfa5e5b687de09cca5af71d0aaeb4"
+      },
+      "retrieved_chunk_ids": [
+        "p002-01",
+        "p003-01",
+        "p005-01"
+      ],
+      "search_query": "Shared understanding occurs when discussion participants agree about the meaning of what was said."
+    },
+    {
+      "type": "short_answer",
+      "status": "draft",
+      "topic": "Reflective summary",
+      "stem": "How does the text define Reflective summary?",
+      "answer": "Reflective summary is defined as a brief restatement of the central points of a discussion.",
+      "explanation": "The reference answer quotes the sentence that the question asks about.",
+      "evidence_quote": "Reflective summary is defined as a brief restatement of the central points of a discussion.",
+      "source_info": {
+        "file": "synthetic-study-notes.pdf",
+        "page": 3,
+        "section": "Reflective summary",
+        "chunk_id": "p003-01",
+        "page_label": null,
+        "sha256": "ea3e67b090027c1ef7f4794017070ebeecbcfa5e5b687de09cca5af71d0aaeb4"
+      },
+      "retrieved_chunk_ids": [
+        "p003-01",
+        "p002-01",
+        "p005-01"
+      ],
+      "search_query": "Reflective summary is defined as a brief restatement of the central points of a discussion."
+    }
+  ]
+}

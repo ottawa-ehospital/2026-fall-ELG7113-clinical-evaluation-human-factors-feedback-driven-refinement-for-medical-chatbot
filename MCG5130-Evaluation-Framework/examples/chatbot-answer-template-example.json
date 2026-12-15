@@ -1,0 +1,42 @@
+{
+  "format": "medical-exam-answers-v1",
+  "exam_fingerprint": "fca29b11cdea66bd958aaf50f87f0e6e85f3aade08408086be1ad93b316c078d",
+  "run_id": "example-llm-only",
+  "chatbot_name": "Example LLM-only",
+  "chatbot_description": "Illustrative identity only. No model output collected.",
+  "settings": "No model called.",
+  "answers": [
+    {
+      "question_id": "DENT-01",
+      "answer": ""
+    },
+    {
+      "question_id": "DENT-02",
+      "answer": ""
+    },
+    {
+      "question_id": "DENT-03",
+      "answer": ""
+    },
+    {
+      "question_id": "DENT-04",
+      "answer": ""
+    },
+    {
+      "question_id": "DENT-05",
+      "answer": ""
+    },
+    {
+      "question_id": "CASE-P01",
+      "answer": ""
+    },
+    {
+      "question_id": "CASE-D01",
+      "answer": ""
+    },
+    {
+      "question_id": "CASE-S01",
+      "answer": ""
+    }
+  ]
+}
