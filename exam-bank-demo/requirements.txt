@@ -1,0 +1,9 @@
+streamlit>=1.49,<2
+pymupdf>=1.26,<3
+langchain-text-splitters>=1,<2
+chromadb>=1.3,<2
+openai>=1.68,<3
+pydantic>=2.10,<3
+httpx>=0.25,<1
+langchain-openai>=1,<2
+quiz-me==0.1.1
