@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2026-12-11T03:41:49.435520+00:00",
+  "source_copy_unchanged_files": 53,
+  "documented_portability_edits": [
+    "scripts/build-exam-assets.mjs",
+    "scripts/build-reference-documents.mjs"
+  ],
+  "worker_build": "passed, 15 embedded assets",
+  "worker_esm_validation": "passed",
+  "node_tests": {
+    "passed": 62,
+    "failed": 0,
+    "skipped": 0
+  },
+  "provider_requests": "mocked only; no paid model call",
+  "real_chatbot_performance_measurements": "not collected",
+  "credential_pattern_scan": "no matches in packaged text and DOCX XML",
+  "excluded_generated_build_files": true,
+  "report_pdf": "8 pages; every page visually reviewed, including repaired table widths",
+  "report_docx": "content and OOXML checked; native rendering unavailable because LibreOffice is not installed",
+  "github_upload": "not performed; source prepared for later integration"
+}

@@ -1,0 +1,86 @@
+{
+  "checked_at": "2026-10-30",
+  "total": 50,
+  "checks": [
+    "Exact topic counts",
+    "Unique IDs",
+    "English question content",
+    "Required fields",
+    "Valid source mapping and HTTPS links",
+    "Source sections recorded",
+    "Per-item paraphrase budget",
+    "DOCX package, labels and hyperlinks re-read"
+  ],
+  "banks": [
+    {
+      "title": "Dental Treatment Aftercare",
+      "items": 10,
+      "sources": 10,
+      "primary_source_words": {
+        "D1": 113,
+        "D2": 122,
+        "D3": 124,
+        "D4": 107,
+        "D5": 191,
+        "D7": 136,
+        "D8": 114,
+        "D9": 115,
+        "D10": 127
+      }
+    },
+    {
+      "title": "Common Skin Problems at Home",
+      "items": 20,
+      "sources": 20,
+      "primary_source_words": {
+        "S1": 117,
+        "S2": 131,
+        "S3": 123,
+        "S4": 125,
+        "S5": 125,
+        "S6": 143,
+        "S7": 131,
+        "S8": 127,
+        "S9": 127,
+        "S10": 123,
+        "S11": 128,
+        "S12": 137,
+        "S13": 118,
+        "S14": 119,
+        "S15": 127,
+        "S16": 116,
+        "S17": 125,
+        "S18": 130,
+        "S19": 115,
+        "S20": 121
+      }
+    },
+    {
+      "title": "Older Adult Health and Everyday Care",
+      "items": 20,
+      "sources": 20,
+      "primary_source_words": {
+        "G1": 124,
+        "G2": 125,
+        "G3": 131,
+        "G4": 114,
+        "G5": 121,
+        "G6": 120,
+        "G7": 120,
+        "G8": 128,
+        "G9": 124,
+        "G10": 113,
+        "G11": 124,
+        "G12": 124,
+        "G13": 122,
+        "G14": 135,
+        "G15": 130,
+        "G16": 124,
+        "G17": 122,
+        "G18": 126,
+        "G19": 131,
+        "G20": 129
+      }
+    }
+  ]
+}
